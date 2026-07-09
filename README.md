@@ -85,8 +85,7 @@ After you get a copy of this repo in your own GitHub account,
 open a machine terminal in your `Repos` folder:
 
 ```shell
-# Replace username with YOUR GitHub username.
-git clone https://github.com/username/ml-02-features
+git clone https://github.com/aboudlal/ml-02-features
 
 cd ml-02-features
 code .
@@ -195,6 +194,15 @@ Update figures to present interesting results from your custom project:
 Additional project instructions, terms, and notes:
 
 [docs/index.md](docs/index.md)
+
+## Phase 4 and Phase 5 Work
+
+For Phase 4, I made a technical modification to the Penguins feature engineering notebook by adding a new engineered feature called `bill_area`.
+
+For Phase 5, I applied feature engineering skills to a new problem and documented my work.
+
+- [Phase 4 Penguins Notebook](notebooks/ml_02_abdellah_boudlal.ipynb)
+- [Project Documentation](https://aboudlal.github.io/ml-02-features/)
 
 ## Citation
 
